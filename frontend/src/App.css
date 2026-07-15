@@ -1,0 +1,228 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #18202b;
+  background: #eef2f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.contenedor {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 35px 0 60px;
+}
+
+.encabezado {
+  margin-bottom: 30px;
+  padding: 30px;
+  border-radius: 16px;
+  color: white;
+  background: #123f6d;
+  box-shadow: 0 8px 20px rgb(0 0 0 / 12%);
+}
+
+.encabezado p {
+  margin: 0 0 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.encabezado h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+}
+
+.encabezado span {
+  color: #d9e8f7;
+}
+
+.curso-formulario,
+.seccion-cursos {
+  margin-bottom: 30px;
+  padding: 26px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 5px 18px rgb(0 0 0 / 8%);
+}
+
+.curso-formulario h2,
+.seccion-cursos h2 {
+  margin-top: 0;
+  color: #123f6d;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.campo label {
+  font-weight: bold;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #b9c4d0;
+  border-radius: 8px;
+  outline: none;
+}
+
+.campo input:focus,
+.campo select:focus {
+  border-color: #2368a2;
+  box-shadow: 0 0 0 3px rgb(35 104 162 / 15%);
+}
+
+.boton-registrar,
+.boton-actualizar,
+.boton-eliminar,
+.mensaje-error button {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  font-weight: bold;
+}
+
+.boton-registrar {
+  width: 100%;
+  color: white;
+  background: #166534;
+}
+
+.boton-registrar:hover {
+  background: #14532d;
+}
+
+.titulo-listado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.titulo-listado h2 {
+  margin-bottom: 4px;
+}
+
+.titulo-listado p {
+  margin: 0;
+  color: #546170;
+}
+
+.boton-actualizar {
+  color: white;
+  background: #2368a2;
+}
+
+.curso-lista {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(250px, 1fr)
+  );
+  gap: 18px;
+}
+
+.curso-card {
+  padding: 20px;
+  border: 1px solid #dce3eb;
+  border-radius: 12px;
+  background: #f9fbfd;
+}
+
+.curso-card__encabezado {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.curso-card h3 {
+  margin-top: 0;
+  color: #123f6d;
+}
+
+.curso-id {
+  padding: 4px 8px;
+  border-radius: 12px;
+  color: #123f6d;
+  background: #dbeafe;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.boton-eliminar {
+  width: 100%;
+  margin-top: 10px;
+  color: white;
+  background: #b42318;
+}
+
+.boton-eliminar:hover {
+  background: #912018;
+}
+
+.mensaje-carga,
+.mensaje-vacio {
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  background: #eef5fc;
+}
+
+.mensaje-error {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #f1a7a7;
+  border-radius: 10px;
+  color: #8f1d1d;
+  background: #fff1f1;
+}
+
+.mensaje-error p {
+  margin-top: 0;
+}
+
+.mensaje-error button {
+  color: white;
+  background: #b42318;
+}
+
+@media (max-width: 600px) {
+  .encabezado h1 {
+    font-size: 1.7rem;
+  }
+
+  .titulo-listado {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
